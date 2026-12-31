@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Recap · 会话复盘"
+  short_description: "沿时间线发现会话里的巧合与反差，生成适合个人风格的复盘和分享图"
+  default_prompt: "用 $ai-recap 从我指定的 AI 使用记录里找出几个意想不到的关联，核对证据，再做一份有我个人风格的复盘。"

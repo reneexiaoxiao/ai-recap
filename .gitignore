@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env*
+*.jsonl
+*.json
+*.sqlite*
+*.db
+*.zip
+*.csv
+private/
+work/
+outputs/
+!examples/railway.jsonl
